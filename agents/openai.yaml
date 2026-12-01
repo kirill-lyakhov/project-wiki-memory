@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Wiki Memory"
+  short_description: "Keep Obsidian-ready project state, decisions, and sources."
+  default_prompt: "Use $project-wiki-memory to initialize or resume the Obsidian-ready memory for this repository."
